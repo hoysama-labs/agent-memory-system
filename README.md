@@ -6,6 +6,10 @@ under 4KB that is injected every turn. It ships a local SQLite core (included un
 and a maintenance wrapper
 that keep facts clean and active automatically.
 
+![Architecture](assets/architecture-en.svg)
+
+![Fact lifecycle](assets/lifecycle-en.svg)
+
 ## Why
 
 - A growing `MEMORY.md` costs tokens every turn and mixes rules with facts.
@@ -46,6 +50,12 @@ that keep facts clean and active automatically.
 - Resolve any `possible_supersede` candidates immediately.
 - No secrets in memory, ever. No projections, no weekly schedule.
 - Death candidates are report-only; archiving them is a human/agent decision.
+
+## Guides
+
+- [Full guide (English)](docs/guide-en.md)
+- [الدليل الكامل (العربية)](docs/guide-ar.md)
+- [README بالعربية](README.ar.md)
 
 ## License
 
