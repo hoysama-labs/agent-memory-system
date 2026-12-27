@@ -15,7 +15,7 @@ the agent cannot tell which wins.
   (`file:line` source + quote), lifecycle state, filters and timestamps.
   Queried on demand, so it can grow without taxing every turn.
 
-![Architecture](../assets/architecture-en.svg)
+![Architecture](../assets/architecture-en.webp)
 
 ## Writing facts
 
@@ -36,7 +36,7 @@ write, runs event-driven maintenance:
 6. Router-bloat alert: if `MEMORY.md` grows past 4KB, the write result
    flags it so stray facts get merged into the database and trimmed.
 
-![Fact lifecycle](../assets/lifecycle-en.svg)
+![Fact lifecycle](../assets/lifecycle-en.webp)
 
 ## Recalling
 

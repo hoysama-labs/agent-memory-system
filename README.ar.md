@@ -5,9 +5,9 @@
 يشمل نواة SQLite محلية (داخل `repo/`، رخصة MIT)، ومهارة للوكيل، ومغلّف صيانة
 يُبقي الحقائق نظيفة ونشطة تلقائياً. عام لأي منصة وكيل.
 
-![بنية النظام](assets/architecture-ar.svg)
+![بنية النظام](assets/architecture-ar.webp)
 
-![دورة حياة الحقيقة](assets/lifecycle-ar.svg)
+![دورة حياة الحقيقة](assets/lifecycle-ar.webp)
 
 ## لماذا
 

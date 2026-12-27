@@ -6,9 +6,9 @@ under 4KB that is injected every turn. It ships a local SQLite core (included un
 and a maintenance wrapper
 that keep facts clean and active automatically.
 
-![Architecture](assets/architecture-en.svg)
+![Architecture](assets/architecture-en.webp)
 
-![Fact lifecycle](assets/lifecycle-en.svg)
+![Fact lifecycle](assets/lifecycle-en.webp)
 
 ## Why
 
